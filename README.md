@@ -1,19 +1,12 @@
-# Hi, I’m Arslan
+# Arslan Khasanov
 
-I’m a student developer who builds games and Python tools. I enjoy designing puzzles, automating repetitive tasks, and exploring how games influence the people who play them.
+I’m a student developer working with Python and Unreal Engine 5. I’ve built a mystery game, two Telegram automation bots, and tools for exploring time-series data.
 
-## Featured project
+## Projects
 
-### Silent Ward
-
-A first-person mystery game set in an abandoned hospital. I built it solo in Unreal Engine 5, designed the levels, and programmed randomized puzzles using Blueprints. I published a playable Windows build on itch.io.
-
-[Download Silent Ward on itch.io](https://arslankhasanov.itch.io/silent-ward)
-
-## Other projects
-
-- **Telegram bots** — Built two bots to automate tasks in Telegram.
-- **Algorithmic trading research** — Built Python systems that integrated APIs and used historical data to backtest strategies that incorporated machine learning.
+- **[Silent Ward](https://arslankhasanov.itch.io/silent-ward)** — My first solo game, a first-person mystery set in an abandoned hospital. I designed the levels and built randomized puzzles in Unreal Engine 5. A playable Windows build is on itch.io.
+- **[Market Data Toolkit](https://github.com/Ars1kk/market-data-toolkit)** — A Python command-line tool that calculates price and volume indicators from candle data. I pulled the feature calculations out of my backtesting project so they can be run on their own.
+- **[Weather Ensemble Lab](https://github.com/Ars1kk/weather-ensemble-lab)** — A Python experiment that compares two- and three-source forecasts for daily high temperatures. The example shows how adding ICON changes the probability assigned to each temperature range.
 
 ## Game design research
 
